@@ -7,7 +7,7 @@ HPlb it's a small css library.
     ```
   - Add this code to body edge:
     ```html
-    <script src="https://cdn.jsdelivr.net/gh/svat100484/HPlb@latest/latest/hplb.css"/>
+    <script src="https://cdn.jsdelivr.net/gh/svat100484/HPlb@latest/latest/hplb.js" />
     ```
     <a href="https://raw.githubusercontent.com/svat100484/HPlb/refs/heads/main/latest/documentation.html" download="documentation.html">Download documentation</a>
 # And here the template:
@@ -19,7 +19,7 @@ HPlb it's a small css library.
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/svat100484/HPlb@latest/latest/hplb.css">
 </head>
 <body>
-    <script src="https://cdn.jsdelivr.net/gh/svat100484/HPlb@latest/latest/hplb.css"/>
+    <script src="https://cdn.jsdelivr.net/gh/svat100484/HPlb@latest/latest/hplb.js" />
 </body>
 </html>
 ```
