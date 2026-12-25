@@ -34,3 +34,7 @@ Add this code at the end of the `<body>` element:
 </body>
 </html>
 ```
+## Glass background
+Put `newglass.svg` in the same directory as `.html` file.
+
+[Download newglass.svg](https://cdn.jsdelivr.net/gh/svat100484/HPlb@latest/latest/newglass.svg)
